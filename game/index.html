@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EMBER LEDGER — a roguelike deckbuilder</title>
+  <meta name="description" content="EMBER LEDGER: climb a burning archive, build a deck of fire and ink, and balance the ledger against the Ash Auditor.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="viewport">
+    <div id="stage">
+      <div id="shaker">
+        <div id="screen" class="screen"></div>
+      </div>
+      <div id="overlay"></div>
+      <div id="fxlayer"></div>
+      <div class="vignette"></div>
+    </div>
+  </div>
+  <noscript>EMBER LEDGER needs JavaScript to run.</noscript>
+  <!-- Plain scripts in dependency order (works from file:// as well as a server). -->
+  <script src="src/rng.js"></script>
+  <script src="src/statuses.js"></script>
+  <script src="src/cards.js"></script>
+  <script src="src/enemies.js"></script>
+  <script src="src/map.js"></script>
+  <script src="src/run.js"></script>
+  <script src="src/rooms.js"></script>
+  <script src="src/combat.js"></script>
+  <script src="src/state.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/fx.js"></script>
+  <script src="src/render.js"></script>
+  <script src="src/flow.js"></script>
+  <script src="src/shots.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
